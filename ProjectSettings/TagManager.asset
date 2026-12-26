@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Sky
+    uniqueID: 1861784897
+    locked: 0
+  - name: Far
+    uniqueID: 2517670599
+    locked: 0
+  - name: Mid
+    uniqueID: 3117531077
+    locked: 0
+  - name: World
+    uniqueID: 3238488393
+    locked: 0
+  - name: Player
+    uniqueID: 1935533409
+    locked: 0
+  - name: Foreground
+    uniqueID: 621768675
+    locked: 0
